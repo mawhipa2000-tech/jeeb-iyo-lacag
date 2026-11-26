@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1792261700173,
+      "tag": "0000_create_budgets",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1792261837632,
+      "tag": "0001_create_budget_months",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1793207535750,
+      "tag": "0002_create_savings_goals",
+      "breakpoints": true
+    }
+  ]
+}
